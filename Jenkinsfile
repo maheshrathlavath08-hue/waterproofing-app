@@ -13,7 +13,7 @@ pipeline {
                 git url: 'https://github.com/maheshrathlavath08-hue/waterproofing-app.git',
                     branch: 'main'
 
-                sh 'whoami'
+                
             }
         }
 
